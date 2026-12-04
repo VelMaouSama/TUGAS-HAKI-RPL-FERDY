@@ -37,3 +37,8 @@ Di bawah logo terdapat tulisan "Kasireen aja!".
 <p>
 <img src="kasireen.png" alt="Kasireen" width="300">
 </p>
+<p>Fungsi Perlindungan:</p>
+<p>
+Mencegah pengembang lain membuat aplikasi serupa dengan nama
+atau logo yang dapat membingungkan konsumen.
+</p>

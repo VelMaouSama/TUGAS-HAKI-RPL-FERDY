@@ -34,4 +34,4 @@ Seluruh hak dilindungi undang-undang.
 Logo menampilkan ikon gelas berisi Thai Tea dengan boba di dalamnya.
 Di bawah logo terdapat tulisan "Kasireen aja!".
 </p>
-<img src="https://github.com/VelMaouSama/TUGAS-HAKI-RPL-FERDY/blob/main/Proyek%20Baru%20[BD0BA3F].png" alt"Kasireen">
+<img src="https://github.com/VelMaouSama/TUGAS-HAKI-RPL-FERDY/raw/main/Proyek%20Baru%20[BD0BA3F].png" alt="Kasireen">

@@ -35,5 +35,5 @@ Logo menampilkan ikon gelas berisi Thai Tea dengan boba di dalamnya.
 Di bawah logo terdapat tulisan "Kasireen aja!".
 </p>
 <p>
-<img src="Proyek Baru [BD0BA3F].png" alt="Kasireen" width="300">
+<img src="kasireen.png" alt="Kasireen" width="300">
 </p>
